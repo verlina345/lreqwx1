@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CLASSY — Профиль ученика</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<!-- data-page="cabinet" подсвечивает пункт «Личный кабинет» в меню -->
+<body data-page="cabinet">
+
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <main class="main">
+
+    <!-- Поиск и колокольчик -->
+    <div class="topbar">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="6.4"/><path d="M15.7 15.7 20 20"/>
+        </svg>
+        <input type="search" placeholder="Поиск">
+      </div>
+      <button class="icon-btn" type="button" title="Уведомления">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M7.3 10.3a4.7 4.7 0 0 1 9.4 0c0 3 .8 4.6 1.6 5.4.3.3.1.9-.4.9H6.1c-.5 0-.7-.6-.4-.9.8-.8 1.6-2.4 1.6-5.4Z"/>
+          <path d="M10.4 19.3a1.85 1.85 0 0 0 3.2 0"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Шапка профиля -->
+    <section class="profile-card">
+      <div class="profile-avatar">АК</div>
+
+      <div class="profile-info">
+        <h1 class="profile-name">Аня Ковалёва</h1>
+        <p class="profile-meta">8 класс · 14 лет</p>
+        <p class="profile-about">
+          Учусь в 8 классе, готовлюсь к ОГЭ по математике.
+          Собираю конспекты, которые помогают разобраться в сложных темах.
+        </p>
+        <div class="profile-actions">
+          <button class="btn-primary btn-primary--sm" type="button">Написать</button>
+          <button class="btn-outline" type="button">Добавить в друзья</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Вкладки -->
+    <div class="tabs-bar">
+      <a class="tabs-item is-active" href="#about">О себе</a>
+      <a class="tabs-item" href="#materials">Материалы</a>
+    </div>
+
+    <!-- Две колонки -->
+    <div class="profile-columns">
+
+      <section class="card" id="about">
+        <h2 class="card-title">О себе</h2>
+
+        <p class="profile-box">
+          Привет! Я Аня. Люблю математику и биологию, а ещё объяснять сложное
+          простыми словами — поэтому делюсь своими конспектами. Здесь я собираю
+          всё, что помогает готовиться к контрольным и экзаменам.
+        </p>
+
+        <h3 class="profile-subtitle">Интересующие предметы</h3>
+        <div class="chips">
+          <span class="chip">Математика</span>
+          <span class="chip">Биология</span>
+          <span class="chip">Химия</span>
+          <span class="chip">Литература</span>
+        </div>
+
+        <h3 class="profile-subtitle">Увлечения</h3>
+        <div class="chips">
+          <span class="chip">Шахматы</span>
+          <span class="chip">Фотография</span>
+          <span class="chip">Плавание</span>
+        </div>
+      </section>
+
+      <section class="card" id="materials">
+        <h2 class="card-title">Материалы</h2>
+        <!-- карточки этого автора рисует js/cards.js -->
+        <div class="profile-materials" data-materials="author" data-author="Аня Ковалёва"></div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <script src="js/store.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

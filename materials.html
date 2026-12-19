@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CLASSY — Материалы</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<!-- data-page="materials" подсвечивает пункт «Материалы» в меню -->
+<body data-page="materials">
+
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <main class="main">
+
+    <!-- Колокольчик уведомлений -->
+    <div class="topbar">
+      <button class="icon-btn" type="button" title="Уведомления">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M7.3 10.3a4.7 4.7 0 0 1 9.4 0c0 3 .8 4.6 1.6 5.4.3.3.1.9-.4.9H6.1c-.5 0-.7-.6-.4-.9.8-.8 1.6-2.4 1.6-5.4Z"/>
+          <path d="M10.4 19.3a1.85 1.85 0 0 0 3.2 0"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Поиск и кнопка загрузки -->
+    <div class="page-tools">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="6.4"/><path d="M15.7 15.7 20 20"/>
+        </svg>
+        <input type="search" placeholder="Найти материал">
+      </div>
+      <button class="btn-primary" type="button" id="upload-open">Загрузить материал</button>
+    </div>
+
+    <!-- Фильтры: выпадающие списки -->
+    <div class="filters">
+
+      <button class="filter" type="button">
+        Все предметы
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M7 10l5 5 5-5"/>
+        </svg>
+      </button>
+
+      <button class="filter" type="button">
+        Все классы
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M7 10l5 5 5-5"/>
+        </svg>
+      </button>
+
+      <button class="filter" type="button">
+        Все типы
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M7 10l5 5 5-5"/>
+        </svg>
+      </button>
+
+      <button class="filter-reset" type="button">Сбросить</button>
+
+    </div>
+
+    <!-- Четыре типа материалов -->
+    <div class="type-grid">
+
+      <button class="type-card" type="button">
+        <span class="type-ico type-ico--blue">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 3.5h5.6L18.5 8.4V20a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1Z"/>
+            <path d="M13.4 3.6v5h5"/>
+          </svg>
+        </span>
+        <span class="type-label">Конспект</span>
+      </button>
+
+      <button class="type-card" type="button">
+        <span class="type-ico type-ico--pink">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="4.5" width="6.4" height="5.4" rx="1.2"/>
+            <rect x="13.6" y="4.5" width="6.4" height="5.4" rx="1.2"/>
+            <rect x="4" y="14.1" width="6.4" height="5.4" rx="1.2"/>
+            <rect x="13.6" y="14.1" width="6.4" height="5.4" rx="1.2"/>
+          </svg>
+        </span>
+        <span class="type-label">Презентация</span>
+      </button>
+
+      <button class="type-card" type="button">
+        <span class="type-ico type-ico--green">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 6.6C10.5 5.2 8.4 4.6 4.6 4.6v13c3.8 0 5.9.7 7.4 2 1.5-1.3 3.6-2 7.4-2v-13c-3.8 0-5.9.6-7.4 2Z"/>
+            <path d="M12 6.6v13"/>
+          </svg>
+        </span>
+        <span class="type-label">Учебник</span>
+      </button>
+
+      <button class="type-card" type="button">
+        <span class="type-ico type-ico--violet">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="5.5" y="4" width="13" height="16" rx="2.2"/>
+            <path d="M9 9h6M9 13h6M9 17h3.5"/>
+          </svg>
+        </span>
+        <span class="type-label">Тесты</span>
+      </button>
+
+    </div>
+
+    <!-- Сетка карточек материалов: их рисует js/cards.js -->
+    <div class="materials-grid" data-materials="all"></div>
+
+  </main>
+
+  <!-- ============ Окно загрузки материала ============ -->
+  <div class="modal" id="upload-modal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="upload-title">
+
+      <div class="modal-head">
+        <h2 class="modal-title" id="upload-title">Загрузить материал</h2>
+        <button class="icon-btn" type="button" id="upload-close" aria-label="Закрыть">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 6l12 12M18 6 6 18"/>
+          </svg>
+        </button>
+      </div>
+
+      <form id="upload-form">
+
+        <!-- Файл -->
+        <div class="field">
+          <label class="drop" id="drop-zone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 16V4.5"/>
+              <path d="M7.5 9 12 4.5 16.5 9"/>
+              <path d="M4.5 15.5v3a1.5 1.5 0 0 0 1.5 1.5h12a1.5 1.5 0 0 0 1.5-1.5v-3"/>
+            </svg>
+            <span class="drop-title" id="drop-title">Перетащи файл сюда или нажми, чтобы выбрать</span>
+            <span class="drop-hint">PDF, DOCX, PPTX — до 20 МБ</span>
+            <input type="file" id="file-input" accept=".pdf,.doc,.docx,.ppt,.pptx">
+          </label>
+        </div>
+
+        <!-- Название -->
+        <div class="field">
+          <label class="field-label" for="title-input">Название</label>
+          <input id="title-input" type="text" autocomplete="off"
+                 placeholder="Например: Конспект по теореме Пифагора">
+          <p class="field-error" id="title-error" hidden>Напиши название — без него не получится.</p>
+        </div>
+
+        <!-- Предмет и класс -->
+        <div class="field-row">
+          <div class="field">
+            <label class="field-label" for="subject-select">Предмет</label>
+            <select id="subject-select">
+              <option>Математика</option>
+              <option>Геометрия</option>
+              <option>Русский язык</option>
+              <option>Литература</option>
+              <option>История</option>
+              <option>Биология</option>
+              <option>Химия</option>
+              <option>Физика</option>
+              <option>Английский язык</option>
+              <option>Информатика</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="grade-select">Класс</label>
+            <select id="grade-select">
+              <option>5 класс</option>
+              <option>6 класс</option>
+              <option>7 класс</option>
+              <option>8 класс</option>
+              <option>9 класс</option>
+              <option>10 класс</option>
+              <option>11 класс</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Тип материала -->
+        <div class="field">
+          <span class="field-label">Тип материала</span>
+          <div class="type-choice" id="type-choice">
+            <button class="choice is-active" type="button" data-type="doc">Конспект</button>
+            <button class="choice" type="button" data-type="pres">Презентация</button>
+            <button class="choice" type="button" data-type="book">Учебник</button>
+            <button class="choice" type="button" data-type="test">Тесты</button>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button class="btn-ghost" type="button" id="upload-cancel">Отмена</button>
+          <button class="btn-primary btn-primary--sm" type="submit">Опубликовать</button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/upload.js"></script>
+</body>
+</html>

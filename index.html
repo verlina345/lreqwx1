@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CLASSY — Главная</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<!-- data-page="home" подсвечивает пункт «Главная» в меню -->
+<body data-page="home">
+
+  <!-- Меню вставляется скриптом из js/layout.js -->
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <main class="main">
+
+    <!-- Колокольчик уведомлений -->
+    <div class="topbar">
+      <button class="icon-btn" type="button" title="Уведомления">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M7.3 10.3a4.7 4.7 0 0 1 9.4 0c0 3 .8 4.6 1.6 5.4.3.3.1.9-.4.9H6.1c-.5 0-.7-.6-.4-.9.8-.8 1.6-2.4 1.6-5.4Z"/>
+          <path d="M10.4 19.3a1.85 1.85 0 0 0 3.2 0"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Пять цветных кнопок быстрых действий -->
+    <div class="quick-actions">
+
+      <a class="quick quick--blue" href="materials.html">
+        <span class="quick-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="6.4"/><path d="M15.7 15.7 20 20"/>
+          </svg>
+        </span>
+        <span>Найти материалы</span>
+      </a>
+
+      <a class="quick quick--green" href="#">
+        <span class="quick-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="8.4"/>
+            <path d="M9.8 9.7a2.3 2.3 0 1 1 3.5 2c-.6.4-1.3.9-1.3 1.7v.3"/>
+            <circle cx="12" cy="17" r=".95" fill="currentColor" stroke="none"/>
+          </svg>
+        </span>
+        <span>Задать вопрос</span>
+      </a>
+
+      <a class="quick quick--purple" href="communities.html">
+        <span class="quick-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6.6 4.6h10.8v14.9l-5.4-3.3-5.4 3.3Z"/>
+          </svg>
+        </span>
+        <span>Вступить в сообщество</span>
+      </a>
+
+      <a class="quick quick--pink" href="#">
+        <span class="quick-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4.2 19.8h4.1L18 10.1a2.05 2.05 0 0 0-2.9-2.9L5.3 16.9Z"/>
+            <path d="M14.4 7.9l2.9 2.9"/>
+          </svg>
+        </span>
+        <span>Создать проект</span>
+      </a>
+
+      <a class="quick quick--orange" href="#">
+        <span class="quick-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9.2" cy="8.2" r="3.2"/>
+            <path d="M3.6 19.2c0-3.1 2.5-4.9 5.6-4.9s5.6 1.8 5.6 4.9"/>
+            <path d="M16.2 5.7a3.1 3.1 0 0 1 0 6"/>
+            <path d="M17.8 14.7c2.1.5 3.4 2 3.4 4.5"/>
+          </svg>
+        </span>
+        <span>Найти ученика</span>
+      </a>
+
+    </div>
+
+    <!-- Блок 1. Популярные материалы -->
+    <section class="card">
+      <div class="card-head">
+        <h2 class="card-title">Популярные материалы</h2>
+        <a class="card-link" href="materials.html">Смотреть все</a>
+      </div>
+      <!-- Карточки появятся здесь: их рисует js/cards.js -->
+      <div class="cards-grid" data-materials="popular"></div>
+    </section>
+
+    <!-- Блок 2. Рекомендуем тебе -->
+    <section class="card">
+      <div class="card-head">
+        <h2 class="card-title">Рекомендуем тебе</h2>
+        <a class="card-link" href="materials.html">Все рекомендации</a>
+      </div>
+      <div class="cards-grid cards-grid--3" data-materials="recommended"></div>
+    </section>
+
+    <!-- Блок 3. Последние публикации -->
+    <section class="card">
+      <div class="card-head">
+        <h2 class="card-title">Последние публикации</h2>
+        <div class="tabs">
+          <a class="tab is-active" href="#">Все</a>
+          <a class="tab" href="#">Мои сообщества</a>
+          <a class="tab" href="#">Популярные</a>
+        </div>
+        <a class="card-link" href="materials.html">Смотреть все</a>
+      </div>
+      <div class="cards-grid" data-materials="recent"></div>
+    </section>
+
+  </main>
+
+  <script src="js/store.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/layout.js"></script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CLASSY — Помощь</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<!-- data-page="help" подсвечивает пункт «Помощь» в меню -->
+<body data-page="help">
+
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <main class="main">
+
+    <!-- Заголовок и колокольчик -->
+    <div class="page-head">
+      <h1 class="page-title">Помощь</h1>
+      <button class="icon-btn" type="button" title="Уведомления">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M7.3 10.3a4.7 4.7 0 0 1 9.4 0c0 3 .8 4.6 1.6 5.4.3.3.1.9-.4.9H6.1c-.5 0-.7-.6-.4-.9.8-.8 1.6-2.4 1.6-5.4Z"/>
+          <path d="M10.4 19.3a1.85 1.85 0 0 0 3.2 0"/>
+        </svg>
+      </button>
+    </div>
+
+    <p class="help-lead">
+      CLASSY ещё развивается: часть функций работает в демо-режиме.
+      Если что-то ведёт себя странно — загляни в вопросы ниже.
+    </p>
+
+    <div class="help-layout">
+
+      <div class="help-main">
+
+        <!-- Поиск по вопросам -->
+        <div class="search-box help-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="6.4"/><path d="M15.7 15.7 20 20"/>
+          </svg>
+          <input type="search" id="help-search" placeholder="Найти ответ на вопрос">
+        </div>
+
+        <section class="card">
+          <h2 class="card-title">Частые вопросы</h2>
+
+          <div class="faq" id="faq">
+
+            <details class="faq-item">
+              <summary>Как загрузить материал?</summary>
+              <p class="faq-answer">
+                Открой раздел «Материалы» и нажми синюю кнопку «Загрузить материал».
+                Перетащи файл в пунктирную рамку или выбери его кликом, заполни
+                название, предмет, класс и тип. После «Опубликовать» карточка сразу
+                появится в каталоге первой и останется там даже после обновления
+                страницы. Сам файл пока не сохраняется — в памяти браузера
+                остаются только название и данные карточки.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Какие типы материалов бывают?</summary>
+              <p class="faq-answer">
+                Четыре: конспект, презентация, учебник и тесты. У каждого свой цвет
+                иконки — по нему тип видно с первого взгляда на карточку.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Как найти материал для своего класса?</summary>
+              <p class="faq-answer">
+                В разделе «Материалы» есть фильтры «Все предметы», «Все классы»
+                и «Все типы». Выбери свои значения — останутся только подходящие
+                карточки. Вернуть всё обратно можно ссылкой «Сбросить».
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Как сохранить понравившийся материал?</summary>
+              <p class="faq-answer">
+                Нажми закладку в правом верхнем углу карточки. Она станет синей,
+                а материал попадёт в сохранённые. Сейчас это работает
+                в демо-режиме: после обновления страницы закладки сбрасываются.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Как вступить в сообщество?</summary>
+              <p class="faq-answer">
+                Открой «Сообщества», выбери подходящее по тегу и нажми «Вступить».
+                Кнопка сменится на «Вы участник», а число участников увеличится
+                на единицу.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Можно ли написать другому ученику?</summary>
+              <p class="faq-answer">
+                Для этого в профиле ученика есть кнопка «Написать». Личные чаты
+                пока в разработке — они появятся в одном из следующих обновлений.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Кто видит мой профиль?</summary>
+              <p class="faq-answer">
+                Профиль видят другие ученики CLASSY: имя, класс, интересы
+                и опубликованные материалы. Личные данные вроде почты или телефона
+                на странице не показываются.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Зачем нужен календарь?</summary>
+              <p class="faq-answer">
+                В календаре видно, когда будут контрольные, доклады и встречи.
+                У дней с событиями есть точка под числом. Нажми на день — справа
+                появится список дел на этот день. Стрелки вверху листают месяцы.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Что делать, если что-то не работает?</summary>
+              <p class="faq-answer">
+                Сначала обнови страницу — меню и карточки собираются скриптом,
+                и иногда ему нужна перезагрузка. Если не помогло, напиши
+                в поддержку и опиши, что именно ты делал.
+              </p>
+            </details>
+
+          </div>
+
+          <p class="help-empty" id="help-empty" hidden>
+            Ничего не нашлось. Попробуй другое слово — например, «сохранить» или «класс».
+          </p>
+        </section>
+
+      </div>
+
+      <aside class="help-side">
+
+        <section class="card">
+          <h2 class="card-title">Быстрые ссылки</h2>
+          <nav class="quick-links">
+            <a href="index.html">
+              Главная
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 6l6 6-6 6"/>
+              </svg>
+            </a>
+            <a href="materials.html">
+              Материалы
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 6l6 6-6 6"/>
+              </svg>
+            </a>
+            <a href="communities.html">
+              Сообщества
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 6l6 6-6 6"/>
+              </svg>
+            </a>
+            <a href="calendar.html">
+              Календарь
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 6l6 6-6 6"/>
+              </svg>
+            </a>
+            <a href="profile.html">
+              Личный кабинет
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 6l6 6-6 6"/>
+              </svg>
+            </a>
+          </nav>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">Не нашли ответ?</h2>
+          <p class="help-text">
+            Напиши в поддержку — постараемся ответить в течение дня.
+            Приложи скриншот, если что-то сломалось: так быстрее разобраться.
+          </p>
+          <a class="btn-primary btn-primary--sm help-mail" href="mailto:help@classy.school">
+            Написать в поддержку
+          </a>
+        </section>
+
+      </aside>
+
+    </div>
+
+  </main>
+
+  <script src="js/store.js"></script>
+  <script src="js/help.js"></script>
+  <script src="js/layout.js"></script>
+</body>
+</html>

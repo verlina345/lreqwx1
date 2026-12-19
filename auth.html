@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CLASSY — Вход и регистрация</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="auth-body">
+
+  <main class="auth-page">
+    <div class="auth-card">
+
+      <a class="auth-brand" href="index.html">
+        <svg viewBox="0 0 40 40" aria-label="CLASSY">
+          <defs>
+            <linearGradient id="mark-auth" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#6FB8FF"/>
+              <stop offset="1" stop-color="#2E8BF3"/>
+            </linearGradient>
+          </defs>
+          <rect width="40" height="40" rx="11" fill="url(#mark-auth)"/>
+          <path d="M25 13.6a7.6 7.6 0 1 0 0 12.8" fill="none" stroke="#fff"
+                stroke-width="3.4" stroke-linecap="round"/>
+          <circle cx="26.6" cy="20" r="2.2" fill="#fff"/>
+        </svg>
+        <span>CLASSY</span>
+      </a>
+
+      <h1 class="auth-title">Добро пожаловать</h1>
+      <p class="auth-sub">
+        Войди в аккаунт или создай новый — так материалы, закладки
+        и сообщества будут связаны с тобой.
+      </p>
+
+      <!-- Уже вошёл -->
+      <div class="auth-signed" id="auth-signed" hidden>
+        <p class="auth-signed-text">
+          Ты уже вошёл как <strong id="auth-signed-name">—</strong>.
+        </p>
+        <a class="btn-primary auth-submit auth-link" href="index.html">Перейти на главную</a>
+      </div>
+
+      <!-- Вкладки -->
+      <div class="auth-tabs">
+        <button class="auth-tab is-active" type="button" data-mode="login">Вход</button>
+        <button class="auth-tab" type="button" data-mode="register">Регистрация</button>
+      </div>
+
+      <!-- Вход -->
+      <form class="auth-form" id="form-login">
+
+        <div class="field">
+          <label class="field-label" for="login-email">Почта</label>
+          <input id="login-email" type="email" autocomplete="email" placeholder="anya@school.ru">
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="login-password">Пароль</label>
+          <input id="login-password" type="password" autocomplete="current-password" placeholder="••••••">
+        </div>
+
+        <p class="auth-error" id="login-error" hidden></p>
+
+        <button class="btn-primary auth-submit" type="submit">Войти</button>
+      </form>
+
+      <!-- Регистрация -->
+      <form class="auth-form" id="form-register" hidden>
+
+        <div class="field-row">
+          <div class="field">
+            <label class="field-label" for="reg-first">Имя</label>
+            <input id="reg-first" type="text" autocomplete="given-name" placeholder="Аня">
+          </div>
+          <div class="field">
+            <label class="field-label" for="reg-last">Фамилия</label>
+            <input id="reg-last" type="text" autocomplete="family-name" placeholder="Ковалёва">
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="reg-grade">Класс</label>
+          <select id="reg-grade">
+            <option>5 класс</option>
+            <option>6 класс</option>
+            <option>7 класс</option>
+            <option>8 класс</option>
+            <option>9 класс</option>
+            <option>10 класс</option>
+            <option>11 класс</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="reg-email">Почта</label>
+          <input id="reg-email" type="email" autocomplete="email" placeholder="anya@school.ru">
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="reg-password">Пароль</label>
+          <input id="reg-password" type="password" autocomplete="new-password" placeholder="••••••">
+          <p class="field-hint">Не меньше 6 символов</p>
+        </div>
+
+        <p class="auth-error" id="register-error" hidden></p>
+
+        <button class="btn-primary auth-submit" type="submit">Создать аккаунт</button>
+
+        <p class="auth-note">
+          Это демо-версия: аккаунт хранится только в этом браузере.
+          После подключения базы данных он станет настоящим.
+        </p>
+      </form>
+
+    </div>
+  </main>
+
+  <script src="js/store.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
